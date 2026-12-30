@@ -1,32 +1,28 @@
-### 박양하 · Yangha Park
+# 박양하 · Yangha Park
 
-생산운영 PM · 공정기술 엔지니어 · 데이터/AI 시스템 빌더
-제조 현장의 문제를 데이터와 소프트웨어로 직접 풀어 왔습니다.
+**현장에서 생긴 문제를, 현장에서 쓰는 시스템으로.**
 
-Production-ops PM and process engineer who builds the data and AI systems the shop floor actually uses.
+생산운영 PM이자 공정기술 엔지니어입니다. 생산라인에서 마주친 문제를 데이터로 좁히고, MES부터 문서 검색 도구까지 직접 만듭니다.
 
-🌐 [yanghapark.com](https://yanghapark.com) · ✍️ [blog](https://blog.yanghapark.com) · ✉️ 64etuor@gmail.com
+I build software for the factory floor, from manufacturing execution systems to AI tools that cite their sources.
 
----
+[포트폴리오](https://yanghapark.com) · [기술 블로그](https://blog.yanghapark.com) · [이메일](mailto:64etuor@gmail.com)
 
-#### 주요 프로젝트
+## 만든 것
 
-| 프로젝트 | 내용 |
-|---|---|
-| [**KIP**](https://github.com/64etuor/kip) | RAG 기반 사내 문서 검색 — 답변마다 원문 위치(페이지·표)를 함께 제시. HWP·스캔 PDF 대응 |
-| [**Work Radar**](https://github.com/64etuor/work-radar) | AI 에이전트를 함께 쓰는 업무 관리 데스크톱 앱 (Tauri · Rust · React) — AI는 제안, 결정은 사람 |
-| [**portfolio**](https://yanghapark.com) | 제조 → 데이터 → AI 여정을 담은 인터랙티브 포트폴리오 (Next.js · Canvas · three.js) |
-| [**capital-atlas**](https://github.com/64etuor/capital-atlas) | 글로벌 자본 흐름 관측 시각화 (React 19 · deck.gl, IMF/World Bank 데이터) |
-| [**posture-stackchan**](https://github.com/64etuor/posture-stackchan) | M5Stack 기반 자세 알림 기기 + PC 모니터 (C++) |
-| **MES 자체 개발** | 신제품 자동화 라인 MES를 외주 없이 3개월 만에 구축 (Django · React · PostgreSQL · OPC UA) |
-| [**cpk-analyst**](https://github.com/64etuor/cpk-analyst) | 공정능력(CPK) 분석 도구 |
+| 프로젝트 | 하는 일 |
+| --- | --- |
+| MES | 신제품 자동화 라인용 MES를 외주 없이 3개월 만에 구축했습니다. Django · React · PostgreSQL · OPC UA |
+| [KIP](https://github.com/64etuor/kip) | HWP와 스캔 PDF에서 답을 찾고, 근거가 있는 페이지와 표를 함께 보여주는 사내 문서 검색 도구입니다. |
+| Work Radar | 흩어진 업무 신호를 모으고 AI가 다음 행동을 제안하는 데스크톱 앱입니다. Tauri · Rust · React |
+| [BAROMETER](https://capital-atlas-eta.vercel.app) | IMF와 세계은행 데이터로 세계 자본 흐름을 시각화합니다. React · deck.gl |
+| [Posture StackChan](https://github.com/64etuor/posture-stackchan) | M5Stack과 PC 모니터를 연동한 자세 알림 장치입니다. C++ |
+| CPK Analyst | 공정능력지수(Cpk)를 계산하는 Python 도구입니다. |
 
-#### 현장 성과
+## 현장에서 바꾼 것
 
-- 생산라인 혁신으로 **연 약 1억 1천만원** 절감, 초음파 용착 불량률 15% → 0%대
-- 공정 데이터 DB화로 사무 공수 **하루 451분** 감축 (2023 MOC Best Employee)
-- S/N 기반 공정 추적성 시스템 구축 (2024 Core Value Award)
+- 생산라인 개선으로 **연간 약 1억 1천만 원**을 절감하고, 초음파 융착 불량률을 **15%에서 0%대**로 낮췄습니다.
+- 공정 데이터를 DB로 옮겨 사무 공수를 **하루 451분** 줄였습니다. 2023 MOC Best Employee.
+- 시리얼 번호 기반 공정 추적 시스템을 구축했습니다. 2024 Core Value Award.
 
-#### Stack
-
-`Python` `TypeScript` `Rust` `SQL` · `FastAPI` `Django` `React` `Next.js` `Tauri` · `PostgreSQL` `SQLite` · `Power Platform` · `MCP` `RAG`
+`Python` · `TypeScript` · `Rust` · `SQL` · `FastAPI` · `Django` · `React` · `Next.js` · `Tauri` · `PostgreSQL` · `SQLite` · `Power Platform` · `MCP` · `RAG`
